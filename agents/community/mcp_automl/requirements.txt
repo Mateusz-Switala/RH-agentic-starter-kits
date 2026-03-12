@@ -1,0 +1,9 @@
+langchain-openai
+langchain
+pyyaml
+httpx
+langgraph
+python-dotenv
+mcp
+langchain_mcp_adapters
+langchain-llama-stack

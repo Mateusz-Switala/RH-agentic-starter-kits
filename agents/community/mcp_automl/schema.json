@@ -1,0 +1,123 @@
+{
+  "properties": {
+    "CheckingStatus": {
+      "description": "Status of checking account balance.",
+      "enum": ["0_to_200", "less_0", "no_checking", "greater_200"],
+      "title": "Checkingstatus",
+      "type": "string"
+    },
+    "LoanDuration": {
+      "description": "Number of months for the loan duration.",
+      "title": "Loanduration",
+      "type": "integer"
+    },
+    "CreditHistory": {
+      "description": "Summary of the applicant's credit history.",
+      "enum": ["credits_paid_to_date", "prior_payments_delayed", "outstanding_credit", "all_credits_paid_back", "no_credits"],
+      "title": "Credithistory",
+      "type": "string"
+    },
+    "LoanPurpose": {
+      "description": "Purpose for which the loan is taken.",
+      "enum": ["other", "car_new", "furniture", "retraining", "education", "vacation", "appliances", "car_used", "repairs", "radio_tv", "business"],
+      "title": "Loanpurpose",
+      "type": "string"
+    },
+    "LoanAmount": {
+      "description": "Total loan amount requested.",
+      "title": "Loanamount",
+      "type": "integer"
+    },
+    "ExistingSavings": {
+      "description": "Amount of existing savings or assets.",
+      "enum": ["100_to_500", "less_100", "500_to_1000", "unknown", "greater_1000"],
+      "title": "Existingsavings",
+      "type": "string"
+    },
+    "EmploymentDuration": {
+      "description": "How long the applicant has been employed.",
+      "enum": ["less_1", "1_to_4", "greater_7", "4_to_7", "unemployed"],
+      "title": "Employmentduration",
+      "type": "string"
+    },
+    "InstallmentPercent": {
+      "description": "Percent of income to be paid as installment.",
+      "title": "Installmentpercent",
+      "type": "integer"
+    },
+    "Sex": {
+      "description": "Gender of the applicant.",
+      "enum": ["female", "male"],
+      "title": "Sex",
+      "type": "string"
+    },
+    "OthersOnLoan": {
+      "description": "Other people jointly liable on the loan.",
+      "enum": ["none", "co-applicant", "guarantor"],
+      "title": "Othersonloan",
+      "type": "string"
+    },
+    "CurrentResidenceDuration": {
+      "description": "Duration of current residence in years.",
+      "title": "Currentresidenceduration",
+      "type": "integer"
+    },
+    "OwnsProperty": {
+      "description": "Type of property owned by applicant.",
+      "enum": ["savings_insurance", "real_estate", "unknown", "car_other"],
+      "title": "Ownsproperty",
+      "type": "string"
+    },
+    "Age": {
+      "description": "Age of the applicant.",
+      "title": "Age",
+      "type": "integer"
+    },
+    "InstallmentPlans": {
+      "description": "Presence of existing installment plans.",
+      "enum": ["none", "stores", "bank"],
+      "title": "Installmentplans",
+      "type": "string"
+    },
+    "Housing": {
+      "description": "Type of housing situation.",
+      "enum": ["own", "free", "rent"],
+      "title": "Housing",
+      "type": "string"
+    },
+    "ExistingCreditsCount": {
+      "description": "Number of existing credits at this bank.",
+      "title": "Existingcreditscount",
+      "type": "integer"
+    },
+    "Job": {
+      "description": "Applicant's job type or category.",
+      "enum": ["skilled", "management_self-employed", "unskilled", "unemployed"],
+      "title": "Job",
+      "type": "string"
+    },
+    "Dependents": {
+      "description": "Number of people financially dependent on applicant.",
+      "title": "Dependents",
+      "type": "integer"
+    },
+    "Telephone": {
+      "description": "Availability of a telephone in residence.",
+      "enum": ["none", "yes"],
+      "title": "Telephone",
+      "type": "string"
+    },
+    "ForeignWorker": {
+      "description": "Whether applicant is a foreign worker.",
+      "enum": ["yes", "no"],
+      "title": "Foreignworker",
+      "type": "string"
+    }
+  },
+  "required": [
+    "LoanAmount",
+    "Age"
+  ],
+  "title": "GeneratedModel",
+  "type": "object"
+}

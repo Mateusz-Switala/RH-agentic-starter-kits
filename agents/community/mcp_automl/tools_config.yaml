@@ -1,0 +1,17 @@
+# MCP tools defined by JSON schema. Each tool gets a name, description, and input schema path.
+# Optional: deployment_url_env and deployment_token_env to call an HTTP deployment with the input.
+
+tools:
+  - name: invoke_credit_risk
+    description: |
+      Invoke deployment about credit risk information based on all information about the person.
+      Provide input fields according to the credit risk schema (checking status, loan details, etc.).
+    schema_path: schema.json
+    # Optional: call an HTTP deployment with the validated input
+    deployment_url_env: DEPLOYMENT_URL
+    deployment_token_env: DEPLOYMENT_TOKEN
+
+  # Example: add more tools with different schemas
+  # - name: another_tool
+  #   description: "Does something with structured input."
+  #   schema_path: path/to/other_schema.json
